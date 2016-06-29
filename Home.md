@@ -8,10 +8,10 @@ Organization: Kitsap Opera
 Email: kyle@3rd3rd.com
 
 ### Team
-Adam Kozie atkozie@gmail.com
-Kate Lee hslee.33754@gmail.com
-Katherine Shaw katherineshawdesign@gmail.com
-Frankie Crescioni 612-210-6259
+* Adam Kozie atkozie@gmail.com
+* Kate Lee hslee.33754@gmail.com
+* Katherine Shaw katherineshawdesign@gmail.com
+* Frankie Crescioni 612-210-6259
 
 Week One (06/27 – 07/01):
 * Client Interview
