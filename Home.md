@@ -8,7 +8,7 @@ Organization: Kitsap Opera
 Email: kyle@3rd3rd.com
 
 ### Development Staging Server
-[kitsap.kateleeseattle.com](kitsap.kateleeseattle.com)
+[kitsapopera.kateleeseattle.com](kitsapopera.kateleeseattle.com)
 
 ### Team
 * Adam Kozie atkozie@gmail.com
