@@ -11,7 +11,7 @@ Email: kyle@3rd3rd.com
 * Adam Kozie atkozie@gmail.com
 * Kate Lee hslee.33754@gmail.com
 * Katherine Shaw katherineshawdesign@gmail.com
-* Frankie Crescioni 612-210-6259
+* Frankie Crescioni frcrescioni@gmail.com
 
 ### Schedules & Deliverable
 Week One (06/27 – 07/01):
