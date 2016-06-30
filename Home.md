@@ -16,6 +16,7 @@ Email: kyle@3rd3rd.com
 ### Schedules & Deliverable
 Week One (06/27 – 07/01):
 * [Client Interview](https://docs.google.com/document/d/1y2kHcwLFbUsZWeCOtBrCi1jCREp07fS1xtUblZIE5qA/edit?usp=sharing)
+* [Client Interview Audio - .m4a download](https://drive.google.com/file/d/0B31jiQquIhrZeGE3dUJFZ1I0bEE/view?usp=sharing)
 * Client Staging Area
 * Development Staging Server
 
