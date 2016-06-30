@@ -14,7 +14,7 @@ Email: kyle@3rd3rd.com
 * Frankie Crescioni 612-210-6259
 
 Week One (06/27 – 07/01):
-* Client Interview
+* [Client Interview](https://docs.google.com/document/d/1y2kHcwLFbUsZWeCOtBrCi1jCREp07fS1xtUblZIE5qA/edit?usp=sharing)
 * Client Staging Area
 * Development Staging Server
 
