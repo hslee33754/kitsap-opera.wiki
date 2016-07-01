@@ -18,7 +18,7 @@ Email: kyle@3rd3rd.com
 
 ### Schedules & Deliverable
 Week One (06/27 – 07/01):
-* Client Interview
+* [Client Interview](https://github.com/hslee33754/kitsap-opera/wiki/Client-Interview)
 * [Client Interview Audio - .m4a download](https://drive.google.com/file/d/0B31jiQquIhrZeGE3dUJFZ1I0bEE/view?usp=sharing)
 * [Client Staging Area](https://github.com/hslee33754/kitsap-opera/wiki)
 * [Development Staging Server](kitsapopera.kateleeseattle.com)
