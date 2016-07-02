@@ -19,7 +19,8 @@ Kyle. Final approval really falls to the board, when the website is finished.
 We don't have a particular date in mind. The sooner the better. We do have a fundraiser August 7th and it would be great to have something up before then. That fundraiser is the outside consideration.
 
 4. Do you have a specific budget range already established for this project?  
-No.
+No.  
+
 
 #### Reasons for New Site
 
@@ -34,3 +35,38 @@ Lack of online presence. The only way for people to be caught up currently is fa
 
 4. Is there an existing strategy in place to meet the business objectives?  
 No.
+
+
+#### Audience
+
+1. Describe a typical visitor of the Kitsap Opera site to us.  
+Hard to say. The users are very diverse - ranging greatly in age, occupation and such.
+
+2. What is the primary "action" a site visitor should take?  
+Have the ability to donate to the opera, or contact for a variety of reasons.
+
+
+#### Perception
+
+1. Use a few adjectives to describe how a site visitor should perceive the site. How should they feel?  
+Captivated. Intrigued. The site should have a classical, traditional feel.
+
+
+#### Technology
+
+1. Are there any specific technologies you would like to use in the site?  
+Not particularly. It would be nice to embed videos of arias and productions. Possibly a few plugins to facilitate photo slideshows.
+
+2. Will you have database functionality?  
+Wordpress.
+
+3. Will you have a need for secured transactions?  
+Possibly - we want people to have the ability to donate on the website. Maybe a paypal plugin?
+
+
+#### Marketing and Updating
+
+1. How do people find out about your current site? Or your facebook, since that's basically your current site.  
+Word of mouth, postcard mailers, ticket stubs and spreading the word ourselves on facebook itself to like the page.
+
+2. 
