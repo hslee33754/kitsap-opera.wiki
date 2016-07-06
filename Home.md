@@ -14,7 +14,6 @@ Email: kyle@3rd3rd.com
 * Adam Kozie, Project Manager (Developer/Designer) atkozie@gmail.com
 * Kate Lee (Developer) hslee.33754@gmail.com
 * Katherine Shaw (Developer/Designer) katherineshawdesign@gmail.com
-* Frankie Crescioni (Developer/Designer) frcrescioni@gmail.com
 
 ### Schedules & Deliverable
 Week One (06/27 – 07/01):
