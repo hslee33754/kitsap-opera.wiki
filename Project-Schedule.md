@@ -1,7 +1,6 @@
 [Project Schedule](https://docs.google.com/document/d/1s3D0X9kXNTFqXDp65ZmL3KNOFHcCyvgDsylv_WRds9Q/edit?usp=sharing)
 
-# Kitsapopera.com
-# Project Schedule
+## Kitsapopera.com Project Schedule
 
 ### Week One (06/27 – 07/01)
 * Client Interview
