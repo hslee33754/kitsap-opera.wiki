@@ -23,8 +23,8 @@ Week One (06/27 – 07/01)
 * [Development Staging Server](http://kitsapopera.kateleeseattle.com)
 
 Week Two (07/04 – 07/08)
-* Project Proposal
-* Project Schedule
+* [Project Proposal](https://github.com/hslee33754/kitsap-opera/wiki/Project-Proposal)
+* [Project Schedule](https://github.com/hslee33754/kitsap-opera/wiki/Project-Schedule)
 
 Week Three (07/11 – 07/15)
 * Information Architecture
