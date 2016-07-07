@@ -16,31 +16,35 @@ Email: kyle@3rd3rd.com
 * Katherine Shaw (Developer/Designer) katherineshawdesign@gmail.com
 
 ### Schedules & Deliverable
-Week One (06/27 – 07/01):
+Week One (06/27 – 07/01)
 * [Client Interview](https://github.com/hslee33754/kitsap-opera/wiki/Client-Interview-A1)
 * [Client Interview Audio - .m4a download](https://drive.google.com/file/d/0B31jiQquIhrZeGE3dUJFZ1I0bEE/view?usp=sharing)
 * [Client Staging Area](https://github.com/hslee33754/kitsap-opera/wiki)
 * [Development Staging Server](http://kitsapopera.kateleeseattle.com)
 
-Week Two (07/04 – 07/08):
+Week Two (07/04 – 07/08)
 * Project Proposal
 * Project Schedule
 
-Week Three (07/11 – 07/15):
+Week Three (07/11 – 07/15)
 * Information Architecture
 * Set Up WordPress & GitHub
 
-Week Four (07/18 – 07/22):
+Week Four (07/18 – 07/22)
 * Content Layout (Wireframes)
 * Create WordPress Content & Menu System
 
-Week Five (07/25 – 07/29):
+Week Five (07/25 – 07/29)
 * Visual Design Studies
 * Templates & Prototype Theme Creation
 * Design Specifications & Visual Assets
 
-Week Six (08/01- 08/05):
+Week Six (08/01- 08/05)
 * Visual Design Implementation & Development
 
-Week Seven (08/08 – 08/12):
+Week Seven (08/08 – 08/12)
 * Final Website & Hand-Off
+
+Finals Week (08/15 – 08/19)
+* Project Presentation
+
