@@ -8,7 +8,7 @@ Organization: Kitsap Opera
 Email: kyle@3rd3rd.com
 
 ### Development Staging Server
-[kitsapopera.kateleeseattle.com](kitsapopera.kateleeseattle.com)
+[kitsapopera.kateleeseattle.com](kitsapopera.kateleeseattle.com/wordpress)
 
 ### Team
 * Adam Kozie, Project Manager (Developer/Designer) atkozie@gmail.com
@@ -20,7 +20,7 @@ Week One (06/27 – 07/01)
 * [Client Interview](https://github.com/hslee33754/kitsap-opera/wiki/Client-Interview-A1)
 * [Client Interview Audio - .m4a download](https://drive.google.com/file/d/0B31jiQquIhrZeGE3dUJFZ1I0bEE/view?usp=sharing)
 * [Client Staging Area](https://github.com/hslee33754/kitsap-opera/wiki)
-* [Development Staging Server](http://kitsapopera.kateleeseattle.com)
+* [Development Staging Server](http://kitsapopera.kateleeseattle.com/wordpress)
 
 Week Two (07/04 – 07/08)
 * [Project Proposal](https://github.com/hslee33754/kitsap-opera/wiki/Project-Proposal)
