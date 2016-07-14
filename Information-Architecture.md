@@ -9,14 +9,9 @@ Competitive Analysis is when research is done on websites that fall within the s
 
 #### Seattle Opera
 
-
-
 #### Skagit Opera
 
-
 #### Vashon Opera
-
-
 
 * Ability to donate to the opera via online payment
 * A link to purchase tickets to shows
@@ -37,38 +32,10 @@ We thought of the patron of the theatre/user and placed ourselves in their shoes
 * Ability to view gallery of costumes for rental
 * Contact information for the opera
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Affinity Diagramming
 Affinity Diagramming is a method used to place ideas into categories. 
 Our team took both the top down and bottom up perspective questions into consideration while creating nodes and placing them 
 A simple card sort exercise was done as a first round brainstorm aimed toward an information architecture. Most of these nodes were directly requested by and discussed with the client, but the card sort also included a few additional nodes that we thought of. 
-
-![](https://drive.google.com/file/d/0B15mLnlBjqy6QWYyeUc4UVlSY0k/view)
-
 
 ## Sitemap
 A sitemap helps lay out where each subject will have a home on the website.
