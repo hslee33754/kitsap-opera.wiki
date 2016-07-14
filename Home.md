@@ -28,7 +28,7 @@ Week Two (07/04 – 07/08)
 
 Week Three (07/11 – 07/15)
 * [Information Architecture](https://github.com/hslee33754/kitsap-opera/wiki/Information-Architecture)
-* Set Up WordPress & GitHub
+* [Set Up WordPress & GitHub](https://github.com/hslee33754/kitsap-opera/wiki/Set-Up-WordPress-&-GitHub)
 
 Week Four (07/18 – 07/22)
 * Content Layout (Wireframes)
