@@ -31,7 +31,7 @@ Week Three (07/11 – 07/15)
 * [Set Up WordPress & GitHub](https://github.com/hslee33754/kitsap-opera/wiki/Set-Up-WordPress-&-GitHub)
 
 Week Four (07/18 – 07/22)
-* Content Layout (Wireframes)
+* [Content Layout (Wireframes)](https://docs.google.com/document/d/1iIjd6UDnVm-8i0p3Hg3aoz-PftEsg3m8i5b9jDkEgL8/edit?usp=sharing)
 * Create WordPress Content & Menu System
 
 Week Five (07/25 – 07/29)
