@@ -35,7 +35,7 @@ Week Four (07/18 – 07/22)
 * Create WordPress Content & Menu System
 
 Week Five (07/25 – 07/29)
-* Visual Design Studies
+* [Visual Design Studies](https://docs.google.com/document/d/1NnNAAR3W8kEhGaVx1q5SlD4Ub4ePM0JJ8noihQfAWL8/edit)
 * Templates & Prototype Theme Creation
 * Design Specifications & Visual Assets
 
