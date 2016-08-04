@@ -8,7 +8,7 @@ Organization: Kitsap Opera
 Email: kyle@3rd3rd.com
 
 ### Development Staging Server
-[kitsapopera.kateleeseattle.com](kitsapopera.kateleeseattle.com/wordpress)
+[kitsapopera.kateleeseattle.com/wordpress](kitsapopera.kateleeseattle.com/wordpress)
 
 ### Team
 * Adam Kozie, Project Manager (Developer/Designer) atkozie@gmail.com
